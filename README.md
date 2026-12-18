@@ -1,14 +1,13 @@
 # Sistem Perpustakaan Mini
 
 ## Nama dan Anggota Kelompok
-- (nama) - (NIM)
+- Walid Taufiq - 25083000017 (Kelompok 11)
 
 ## Deskripsi
-Program CLI untuk petugas perpustakaan: mengelola koleksi buku, mencatat riwayat,
-membatalkan aksi, dan mengatur antrean pemesanan.
+Program CLI untuk petugas perpustakaan: mengelola koleksi buku, mencatat riwayat, membatalkan aksi, dan mengatur antrean pemesanan.
 
 ## Cara Menjalankan
-1. `git clone (link repository)`
+1. `git clone https://github.com/walidkhecil95-creator/Perpustakaan_mini-.git`
 2. Masuk ke folder hasil clone.
 3. `python main.py` (Python 3.8 ke atas, tanpa library eksternal)
 
@@ -19,4 +18,4 @@ membatalkan aksi, dan mengatur antrean pemesanan.
 - Q1 sampai Q6: antrean pemesanan (Queue)
 
 ## Pembagian Tugas
-- (isi sesuai kondisi sebenarnya)
+- Dikerjakan secara individu oleh Walid Taufiq (seluruh tahap 1 sampai 4)
